@@ -1,0 +1,8 @@
+{
+  "note": "みんなの駐車場マップの予約サービス紹介リンク。{url} の部分に各社の検索結果ページが入る。空文字なら紹介リンクなしで直接開く。",
+  "templates": {
+    "akippa": "https://px.a8.net/svt/ejp?a8mat=4BEO5U+AM8B5E+3NAY+65U42&a8ejpredirect={url}",
+    "timesB": "",
+    "tokuP": ""
+  }
+}
